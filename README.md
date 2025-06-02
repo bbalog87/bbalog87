@@ -16,4 +16,4 @@
 * I use BASH and python for scripting pipeline and reformatting data;
 * Both Conda and Nextflow are good friends of mine;
 * I leverage BASH and python for developing workflows;
-* I advocate for reproducible research and open science by making my worklows and pipelines as transparent and reprocdicele as posible.
+* I advocate for reproducible research and open science by making my workflows and pipelines as transparent and reprocdicele as posible.
