@@ -9,7 +9,7 @@
 
 ### Welcome, I am Julien!
 
-* I'm a trained bioinformatician and currently a computational Scientist at the Bernard-Nocht Institute (BNI) for Tropical Medicine
+* I'm a trained bioinformatician and currently a Senior Bioinformatics Scientist at the Bernard-Nocht Institute (BNI) for Tropical Medicine
 * I integrate well-established NGS technologies for microbial & animal genome assembly and annotation;
 * I use HPC for large scale data processing;
 * I am R enthiast, which I primarily leverage for data cleaning, wrangling and visualization in the tidyverse ecosystem; 
