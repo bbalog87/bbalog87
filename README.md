@@ -5,6 +5,7 @@
 
 <p>
   <a href="https://bbalog87.github.io"><img alt="Website" src="https://img.shields.io/badge/website-bbalog87.github.io-0B6E69?style=flat-square"></a>
+  <a href="https://www.linkedin.com/in/julien-a-nguinkal-720360143/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-julien--a--nguinkal-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Nguinkal+JA%5BAuthor%5D&sort=date"><img alt="Publications on PubMed" src="https://img.shields.io/badge/publications-PubMed-326599?style=flat-square"></a>
   <a href="mailto:balogog87@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-balogog87%40gmail.com-5B6B70?style=flat-square"></a>
   <img alt="Languages spoken" src="https://img.shields.io/badge/languages-French%20%7C%20English%20%7C%20German-5B6B70?style=flat-square">
@@ -12,10 +13,10 @@
 
 I build sequencing and analysis workflows that turn pathogen genomes into public health decisions: outbreak response, antimicrobial resistance (AMR) surveillance and One Health programmes, mostly with partners across Africa.
 
-- **Now:** Senior Field Bioinformatics Scientist at Thermo Fisher Scientific, supporting clinical next-generation sequencing (NGS) users across Europe, the Middle East and Africa.
+- **Now:** Senior Field Bioinformatics Scientist at Thermo Fisher Scientific, supporting clinical next-generation sequencing (NGS) laboratories across Europe, the Middle East and Africa on Genexus, Ion Torrent, Ion Reporter and Oncomine assays: complex cases, software verification, custom workflows and customer training.
 - **Before:** Senior Bioinformatics Scientist at the Bernhard Nocht Institute for Tropical Medicine (BNITM), Hamburg. Led the bioinformatics pillar of the East African Community (EAC) Regional One Health Surveillance Programme across six partner states.
 - **Outbreaks:** genomic field deployments for Mpox (Burundi, 2024) and Marburg virus disease (Tanzania, 2023 and 2025).
-- **Training:** more than 80 scientists from 34 African Union member states trained through the Africa CDC Pathogen Genomics Initiative.
+- **Training:** more than 80 scientists from 34 African Union member states trained through the Africa CDC Pathogen Genomics Initiative; 12 courses taught in 9 countries since 2023.
 - **Community:** co-chair of the IT and Informatics Sub-Committee of the African BioGenome Project.
 - **Background:** Dr.-Ing. in bioinformatics (University of Rostock), MSc (Jena, Leibniz-HKI), BSc (Bielefeld).
 
