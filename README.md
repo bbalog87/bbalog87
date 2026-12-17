@@ -79,6 +79,11 @@ Full list on [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Nguinkal+JA%5BAuthor
 **Recently active repositories**
 
 <!-- RECENT:START -->
+- [**rnaseq-pipeline**](https://github.com/bbalog87/rnaseq-pipeline) <sub>(R, updated 2026-12-17)</sub>
+- [**taxon_aware_amr**](https://github.com/bbalog87/taxon_aware_amr): Taxon-aware AMR and virulence detection for heterogeneous one health surveillance inputs <sub>(Python, updated 2026-05-13)</sub>
+- [**fluoroquinolone-AMR-campylobacter**](https://github.com/bbalog87/fluoroquinolone-AMR-campylobacter): Scripts, workflows, and results for analyzing quinolone and fluoroquinolone resistance in global Campylobacter isolates <sub>(R, updated 2026-05-06)</sub>
+- [**mpxv-pooling-fieldstudy**](https://github.com/bbalog87/mpxv-pooling-fieldstudy): Pipeline and results from a field study evaluating Illumina VSP2 pooling strategies for Mpox virus genomic surveillance in outbreak settings <sub>(R, updated 2026-01-13)</sub>
+- [**acdc_mpox_training**](https://github.com/bbalog87/acdc_mpox_training): Mpox Nextstrain Training Workflow <sub>(Shell, updated 2025-09-08)</sub>
 <!-- RECENT:END -->
 
 <sub>Statistics and the list above are rebuilt every day by [a workflow in this repository](.github/workflows/profile-stats.yml) from public GitHub data.</sub>
