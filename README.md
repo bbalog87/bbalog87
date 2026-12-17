@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Julien Alban Nguinkal: pathogen genomics, bioinformatics and One Health surveillance" src="assets/banner-light.svg" width="100%">
+  <img alt="Julien Alban Nguinkal: bioinformatics across clinical NGS, transcriptomics, genomes and pathogens" src="assets/banner-light.svg" width="100%">
 </picture>
 
 <p>
@@ -11,7 +11,16 @@
   <img alt="Languages spoken" src="https://img.shields.io/badge/languages-French%20%7C%20English%20%7C%20German-5B6B70?style=flat-square">
 </p>
 
-I build sequencing and analysis workflows that turn pathogen genomes into public health decisions: outbreak response, antimicrobial resistance (AMR) surveillance and One Health programmes, mostly with partners across Africa.
+I am a bioinformatician who turns sequencing data into results that clinicians, researchers and public health teams can act on. My work spans clinical oncology NGS, transcriptomics, genome assembly, pathogen genomics and antimicrobial resistance (AMR), from pipeline design to validation, troubleshooting and training.
+
+| Area | What I have done |
+|---|---|
+| **Clinical NGS and oncology** | Escalated analysis cases and software verification for clinical IVD installations on Ion Torrent and Genexus with Oncomine assays (Thermo Fisher) |
+| **Transcriptomics** | [rnaseq-pipeline](https://github.com/bbalog87/rnaseq-pipeline) for RNA-Seq differential expression and enrichment; RNA-Seq and statistical modelling course for cancer research, Universitätsspital Zürich; [pikeperch transcriptomics](https://github.com/bbalog87/Pikeperch_transcriptomics); fungal infection RNA-Seq and microarrays (MSc, Leibniz-HKI); CHO cell RNA-Seq (Boehringer Ingelheim) |
+| **Genome assembly** | Haplotype-resolved, near telomere-to-telomere African catfish genome (*Scientific Data*, 2024); IT and Informatics Sub-Committee of the African BioGenome Project |
+| **Pathogen genomics** | Mpox and Marburg outbreak sequencing in the field; *Vibrio cholerae* and *Campylobacter* genomic epidemiology |
+| **AMR and One Health** | [taxon_aware_amr](https://github.com/bbalog87/taxon_aware_amr) and [AmrFlow](https://github.com/bbalog87/amr-ngs-pipeline); bioinformatics lead of the East African Community One Health surveillance programme |
+| **Pipelines and teaching** | Nextflow, R/Bioconductor, Apptainer and SLURM workflows; 13 courses in 11 countries |
 
 - **Now:** Senior Field Bioinformatics Application Scientist (Scientist III, Field Applications) at Thermo Fisher Scientific, Life Sciences Solutions Group, in Field Bioinformatics for Europe, the Middle East and Africa (EMEA). I own complex and escalated cases for laboratories using the Clinical Sequencing Division (CSD) NGS portfolio (Genexus, Ion Torrent, Ion Reporter, Oncomine assays), deliver software verification for clinical IVD installations, build custom workflows and train customers.
 - **Before:** Senior Bioinformatics Scientist at the Bernhard Nocht Institute for Tropical Medicine (BNITM), Hamburg. Led the bioinformatics pillar of the East African Community (EAC) Regional One Health Surveillance Programme across six partner states.
