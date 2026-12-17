@@ -13,7 +13,7 @@
 
 I build sequencing and analysis workflows that turn pathogen genomes into public health decisions: outbreak response, antimicrobial resistance (AMR) surveillance and One Health programmes, mostly with partners across Africa.
 
-- **Now:** Senior Field Bioinformatics Scientist at Thermo Fisher Scientific, supporting clinical next-generation sequencing (NGS) laboratories across Europe, the Middle East and Africa on Genexus, Ion Torrent, Ion Reporter and Oncomine assays: complex cases, software verification, custom workflows and customer training.
+- **Now:** Senior Field Bioinformatics Application Scientist (Scientist III, Field Applications) at Thermo Fisher Scientific, Field Bioinformatics for Europe, the Middle East and Africa. I own complex and escalated cases for laboratories using the Clinical Sequencing Division (CSD) NGS portfolio (Genexus, Ion Torrent, Ion Reporter, Oncomine assays), deliver software verification for clinical IVD installations, build custom workflows and train customers.
 - **Before:** Senior Bioinformatics Scientist at the Bernhard Nocht Institute for Tropical Medicine (BNITM), Hamburg. Led the bioinformatics pillar of the East African Community (EAC) Regional One Health Surveillance Programme across six partner states.
 - **Outbreaks:** genomic field deployments for Mpox (Burundi, 2024) and Marburg virus disease (Tanzania, 2023 and 2025).
 - **Training:** more than 80 scientists from 34 African Union member states trained through the Africa CDC Pathogen Genomics Initiative; 13 courses taught in 11 countries since 2023, most recently RNA-Seq analysis and biostatistical modelling for cancer research at Universitätsspital Zürich (2026).
