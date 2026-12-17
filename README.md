@@ -1,19 +1,84 @@
-### Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Julien Alban Nguinkal: pathogen genomics, bioinformatics and One Health surveillance" src="assets/banner-light.svg" width="100%">
+</picture>
 
-<!--
-**bbalog87/bbalog87** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p>
+  <a href="https://bbalog87.github.io"><img alt="Website" src="https://img.shields.io/badge/website-bbalog87.github.io-0B6E69?style=flat-square"></a>
+  <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Nguinkal+JA%5BAuthor%5D&sort=date"><img alt="Publications on PubMed" src="https://img.shields.io/badge/publications-PubMed-326599?style=flat-square"></a>
+  <a href="mailto:balogog87@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-balogog87%40gmail.com-5B6B70?style=flat-square"></a>
+  <img alt="Languages spoken" src="https://img.shields.io/badge/languages-French%20%7C%20English%20%7C%20German-5B6B70?style=flat-square">
+</p>
 
+I build sequencing and analysis workflows that turn pathogen genomes into public health decisions: outbreak response, antimicrobial resistance (AMR) surveillance and One Health programmes, mostly with partners across Africa.
 
--->
+- **Now:** Senior Field Bioinformatics Scientist at Thermo Fisher Scientific, supporting clinical next-generation sequencing (NGS) users across Europe, the Middle East and Africa.
+- **Before:** Senior Bioinformatics Scientist at the Bernhard Nocht Institute for Tropical Medicine (BNITM), Hamburg. Led the bioinformatics pillar of the East African Community (EAC) Regional One Health Surveillance Programme across six partner states.
+- **Outbreaks:** genomic field deployments for Mpox (Burundi, 2024) and Marburg virus disease (Tanzania, 2023 and 2025).
+- **Training:** more than 80 scientists from 34 African Union member states trained through the Africa CDC Pathogen Genomics Initiative.
+- **Community:** co-chair of the IT and Informatics Sub-Committee of the African BioGenome Project.
+- **Background:** Dr.-Ing. in bioinformatics (University of Rostock), MSc (Jena, Leibniz-HKI), BSc (Bielefeld).
 
+## Featured work
 
-### Welcome, I am Julien!
+| Project | What it does | Stack |
+|---|---|---|
+| [**rnaseq-pipeline**](https://github.com/bbalog87/rnaseq-pipeline) | Bulk RNA-Seq counts to differential expression (DESeq2, edgeR, limma-voom), gene set enrichment and a report, with provenance for every run | R, Bioconductor, Quarto, Apptainer, SLURM |
+| [**taxon_aware_amr**](https://github.com/bbalog87/taxon_aware_amr) | Taxon-aware AMR and virulence gene detection for mixed One Health surveillance inputs | Python, AMRFinderPlus, CARD, VFDB |
+| [**fluoroquinolone-AMR-campylobacter**](https://github.com/bbalog87/fluoroquinolone-AMR-campylobacter) | gyrA QRDR mutation dynamics in *Campylobacter* from three decades of global surveillance genomes | R, Bash |
+| [**mpxv-pooling-fieldstudy**](https://github.com/bbalog87/mpxv-pooling-fieldstudy) | Sample pooling strategies for Mpox genomic surveillance with the Illumina Viral Surveillance Panel, Burundi 2024 ([BMJ Public Health, 2026](https://doi.org/10.1136/bmjph-2025-003878)) | Bash, R |
+| [**acdc_mpox_training**](https://github.com/bbalog87/acdc_mpox_training) | Hands-on Nextstrain workflow for Mpox phylogenetics, used in Africa CDC training | Nextstrain, Nextclade, IQ-TREE |
+| [**catfish-genome**](https://github.com/bbalog87/catfish-genome) | Haplotype-resolved, near telomere-to-telomere assembly of the African catfish ([Scientific Data, 2024](https://doi.org/10.1038/s41597-024-03906-9)) | PacBio HiFi, ONT, Hi-C |
+| [**amr-ngs-pipeline**](https://github.com/bbalog87/amr-ngs-pipeline) | AmrFlow: Nextflow pipeline from raw FASTQ to AMR profiles for bacterial isolates | Nextflow, fastp, AMR databases |
+| [**EAC_Bioinf_Training**](https://github.com/bbalog87/EAC_Bioinf_Training) | Training-of-trainers material for genomic surveillance in the East African Community | Bash, R, SOPs |
 
-* I'm a trained bioinformatician and currently a Senior Bioinformatics Scientist at the Bernard-Nocht Institute (BNI) for Tropical Medicine
-* I integrate well-established NGS technologies for microbial & animal genome assembly and annotation;
-* I use HPC for large scale data processing;
-* I am R enthiast, which I primarily leverage for data cleaning, wrangling and visualization in the tidyverse ecosystem; 
-* I use BASH and python for scripting pipeline and reformatting data;
-* Both Conda and Nextflow are good friends of mine;
-* I leverage BASH and python for developing workflows;
-* I advocate for reproducible research and open science by making my workflows and pipelines as transparent and reprocdicele as posible.
+## Selected publications
+
+- **Nguinkal JA**, et al. Evaluation of optimal pooling strategies for Mpox virus genomic surveillance using the Illumina Viral Surveillance Panel on the iSeq100 platform in outbreak settings. *BMJ Public Health* (2026). [doi:10.1136/bmjph-2025-003878](https://doi.org/10.1136/bmjph-2025-003878)
+- Mapunda LA, et al. Genomic insights into Marburg virus strains from 2023 and 2025 outbreaks in Kagera, Tanzania. *Emerging Infectious Diseases* (2026). [doi:10.3201/eid3201.251314](https://doi.org/10.3201/eid3201.251314)
+- **Nguinkal JA**, et al. A capacity strengthening model toward self-reliant and sustainable One Health workforce in six East African Community Partner States. *Frontiers in Public Health* (2025). [doi:10.3389/fpubh.2025.1636817](https://doi.org/10.3389/fpubh.2025.1636817)
+- Gehre F, et al. Rapid regional mobile laboratory response and genomic monkeypox virus (MPXV) surveillance in seven East African Community partner states, August 2024. *Eurosurveillance* (2024). [doi:10.2807/1560-7917.ES.2024.29.35.2400541](https://doi.org/10.2807/1560-7917.ES.2024.29.35.2400541)
+- **Nguinkal JA**, et al. Assessment of the pathogen genomics landscape highlights disparities and challenges for effective AMR surveillance and outbreak response in the East African Community. *BMC Public Health* (2024). [doi:10.1186/s12889-024-18990-0](https://doi.org/10.1186/s12889-024-18990-0)
+- **Nguinkal JA**, et al. Haplotype-resolved and near-T2T genome assembly of the African catfish (*Clarias gariepinus*). *Scientific Data* (2024). [doi:10.1038/s41597-024-03906-9](https://doi.org/10.1038/s41597-024-03906-9)
+
+Full list on [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Nguinkal+JA%5BAuthor%5D&sort=date) and on [my website](https://bbalog87.github.io/#publications).
+
+## Tools I work with
+
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![Bioconductor](https://img.shields.io/badge/Bioconductor-1A81C2?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Nextflow](https://img.shields.io/badge/Nextflow-0DC09D?style=flat-square)
+![Nextstrain](https://img.shields.io/badge/Nextstrain-4B8BBE?style=flat-square)
+![Conda](https://img.shields.io/badge/Conda-44A833?style=flat-square&logo=anaconda&logoColor=white)
+![Apptainer](https://img.shields.io/badge/Apptainer-2B6CB0?style=flat-square)
+![SLURM](https://img.shields.io/badge/SLURM%20%2F%20HPC-5B6B70?style=flat-square)
+![Quarto](https://img.shields.io/badge/Quarto-39729E?style=flat-square&logo=quarto&logoColor=white)
+![Illumina](https://img.shields.io/badge/Illumina-FFA500?style=flat-square)
+![Oxford Nanopore](https://img.shields.io/badge/Oxford%20Nanopore-0084A9?style=flat-square)
+![PacBio HiFi](https://img.shields.io/badge/PacBio%20HiFi-DF1995?style=flat-square)
+![Ion Torrent](https://img.shields.io/badge/Ion%20Torrent-E71316?style=flat-square)
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img alt="GitHub statistics" src="assets/stats-light.svg" height="205">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <img alt="Languages in public repositories" src="assets/languages-light.svg" height="205">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img alt="Contributions in the last 12 months" src="assets/activity-light.svg" width="100%">
+</picture>
+
+**Recently active repositories**
+
+<!-- RECENT:START -->
+<!-- RECENT:END -->
+
+<sub>Statistics and the list above are rebuilt every day by [a workflow in this repository](.github/workflows/profile-stats.yml) from public GitHub data.</sub>
