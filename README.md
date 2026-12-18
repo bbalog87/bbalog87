@@ -6,8 +6,9 @@
 <p>
   <a href="https://bbalog87.github.io"><img alt="Website" src="https://img.shields.io/badge/website-bbalog87.github.io-0B6E69?style=flat-square"></a>
   <a href="https://www.linkedin.com/in/dr-julien-nguinkal/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-dr--julien--nguinkal-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://scholar.google.com/citations?user=LycJ5pIAAAAJ&hl=en"><img alt="Google Scholar" src="https://img.shields.io/badge/Google%20Scholar-profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white"></a>
   <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Nguinkal+JA%5BAuthor%5D&sort=date"><img alt="Publications on PubMed" src="https://img.shields.io/badge/publications-PubMed-326599?style=flat-square"></a>
-  <a href="mailto:balogog87@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-balogog87%40gmail.com-5B6B70?style=flat-square"></a>
+  <a href="https://bbalog87.github.io/#contact"><img alt="Contact" src="https://img.shields.io/badge/contact-via%20website-5B6B70?style=flat-square"></a>
   <img alt="Languages spoken" src="https://img.shields.io/badge/languages-French%20%7C%20English%20%7C%20German-5B6B70?style=flat-square">
 </p>
 
@@ -51,7 +52,7 @@ I am a bioinformatician who turns sequencing data into results that clinicians, 
 - **Nguinkal JA**, et al. Assessment of the pathogen genomics landscape highlights disparities and challenges for effective AMR surveillance and outbreak response in the East African Community. *BMC Public Health* (2024). [doi:10.1186/s12889-024-18990-0](https://doi.org/10.1186/s12889-024-18990-0)
 - **Nguinkal JA**, et al. Haplotype-resolved and near-T2T genome assembly of the African catfish (*Clarias gariepinus*). *Scientific Data* (2024). [doi:10.1038/s41597-024-03906-9](https://doi.org/10.1038/s41597-024-03906-9)
 
-Full list on [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Nguinkal+JA%5BAuthor%5D&sort=date) and on [my website](https://bbalog87.github.io/#publications).
+Full list on [Google Scholar](https://scholar.google.com/citations?user=LycJ5pIAAAAJ&hl=en), [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Nguinkal+JA%5BAuthor%5D&sort=date) and on [my website](https://bbalog87.github.io/#publications).
 
 ## Tools I work with
 
