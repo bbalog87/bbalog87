@@ -16,14 +16,14 @@ I am a bioinformatician who turns sequencing data into results that clinicians, 
 
 | Area | What I have done |
 |---|---|
-| **Clinical NGS and oncology** | Escalated analysis cases and software verification for clinical IVD installations on Ion Torrent and Genexus with Oncomine assays (Thermo Fisher) |
+| **Clinical NGS and oncology** | Escalated analysis cases, research use only (RUO) and custom panels, and software verification for in vitro diagnostic (IVD) installations on Ion Torrent and Genexus with Oncomine assays (Thermo Fisher) |
 | **Transcriptomics** | [rnaseq-pipeline](https://github.com/bbalog87/rnaseq-pipeline) for RNA-Seq differential expression and enrichment; RNA-Seq and statistical modelling course for cancer research, Universitätsspital Zürich; [pikeperch transcriptomics](https://github.com/bbalog87/Pikeperch_transcriptomics); fungal infection RNA-Seq and microarrays (MSc, Leibniz-HKI); CHO cell RNA-Seq (Boehringer Ingelheim) |
 | **Genome assembly** | Haplotype-resolved, near telomere-to-telomere African catfish genome (*Scientific Data*, 2024); IT and Informatics Sub-Committee of the African BioGenome Project |
 | **Pathogen genomics** | Mpox and Marburg outbreak sequencing in the field; *Vibrio cholerae* and *Campylobacter* genomic epidemiology |
 | **AMR and One Health** | [taxon_aware_amr](https://github.com/bbalog87/taxon_aware_amr) and [AmrFlow](https://github.com/bbalog87/amr-ngs-pipeline); bioinformatics lead of the East African Community One Health surveillance programme |
 | **Pipelines and teaching** | Nextflow, R/Bioconductor, Apptainer and SLURM workflows; 13 courses in 11 countries |
 
-- **Now:** Senior Field Bioinformatics Scientist (Scientist III, Field Applications) at Thermo Fisher Scientific, Life Sciences Solutions Group, in Field Bioinformatics for Europe, the Middle East and Africa (EMEA). I own complex and escalated cases for laboratories using the Clinical Sequencing Division (CSD) NGS portfolio (Genexus, Ion Torrent, Ion Reporter, Oncomine assays), deliver software verification for clinical IVD installations, build custom workflows and train customers.
+- **Now:** Senior Field Bioinformatics Scientist (Scientist III, Field Applications) at Thermo Fisher Scientific, Life Sciences Solutions Group, in Field Bioinformatics for Europe, the Middle East and Africa (EMEA). I own complex and escalated cases for laboratories using the Clinical Sequencing Division (CSD) NGS portfolio (Genexus, Ion Torrent, Ion Reporter, Oncomine assays), support research use only (RUO) and custom panels, deliver software verification for in vitro diagnostic (IVD) installations, build custom workflows and train customers.
 - **Before:** Senior Bioinformatics Scientist at the Bernhard Nocht Institute for Tropical Medicine (BNITM), Hamburg. Led the bioinformatics pillar of the East African Community (EAC) Regional One Health Surveillance Programme across six partner states.
 - **Outbreaks:** genomic field deployments for Mpox (Burundi, 2024) and Marburg virus disease (Tanzania, 2023 and 2025).
 - **Training:** more than 80 scientists from 34 African Union member states trained through the Africa CDC Pathogen Genomics Initiative; 13 courses taught in 11 countries since 2023, most recently RNA-Seq analysis and biostatistical modelling for cancer research at Universitätsspital Zürich (2026).
